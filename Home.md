@@ -1,1 +1,1 @@
-Welcome to the RE-ToolsBot wiki!
+[Welcome to the RE-ToolsBot wiki!](https://github.com/BL-BlueLighting/RE-ToolsBot/wiki/%E4%B8%BB%E9%A1%B5)
